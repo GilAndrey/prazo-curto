@@ -54,6 +54,11 @@ fun LoginScreen(modifier: Modifier = Modifier, navController: NavController) {
         mutableStateOf(false)
     }
 
+    // verifica se os dados de autenticação estão presentes - Cache
+    if (autentica.currentUser != null) {
+        navController.navigate("home")
+    }
+
     Column(
         modifier = Modifier
             .fillMaxSize(),
