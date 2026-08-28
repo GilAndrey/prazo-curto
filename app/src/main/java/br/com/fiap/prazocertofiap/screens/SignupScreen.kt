@@ -150,7 +150,9 @@ fun SignupScreen(
         }
         Spacer(modifier = modifier.height(8.dp))
         TextButton(
-            onClick = {}
+            onClick = {
+                navController.navigate("login")
+            }
         ) {
             Text("Já tem uma conta? Entrar")
         }
